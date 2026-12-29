@@ -1,6 +1,6 @@
--- LSP servers we want auto-installed and enabled. mason and mason-lspconfig
--- are added via vim.pack in init.lua but mason-lspconfig is not setup there,
--- so we do that here.
+-- LSP servers we want auto-installed and enabled. init.lua sets mason-lspconfig
+-- up with automatic_enable = false, so we call setup again here (settings merge)
+-- to turn it back on and add our server list.
 
 vim.lsp.config('pyright', {
   settings = {
