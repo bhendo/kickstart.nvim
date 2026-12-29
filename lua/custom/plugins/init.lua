@@ -15,7 +15,6 @@ require 'kickstart.plugins.indent_line'
 require 'kickstart.plugins.lint'
 require 'kickstart.plugins.autopairs'
 require 'kickstart.plugins.neo-tree'
-require 'kickstart.plugins.gitsigns'
 
 -- LSP / Mason extras (depend on init.lua's mason + mason-lspconfig)
 require 'custom.plugins.lsp'
